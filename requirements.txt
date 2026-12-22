@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+plotly
+pyarrow
+mlflow
+streamlit
+pytest

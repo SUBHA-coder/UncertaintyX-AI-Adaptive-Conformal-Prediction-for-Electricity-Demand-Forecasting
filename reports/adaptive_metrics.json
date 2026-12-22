@@ -1,0 +1,9 @@
+{
+    "target_coverage": 0.9,
+    "adaptive_coverage": 0.9002823497004339,
+    "average_width": 1237.3951169526945,
+    "mae": 270.2082178905137,
+    "gamma": 0.01,
+    "window_size": 1000,
+    "final_alpha": 0.16700000000000054
+}

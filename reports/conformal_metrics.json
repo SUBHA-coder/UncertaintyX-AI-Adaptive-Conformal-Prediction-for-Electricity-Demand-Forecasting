@@ -1,0 +1,10 @@
+{
+    "alpha": 0.1,
+    "target_coverage": 0.9,
+    "calibration_samples": 21779,
+    "conformal_threshold": 555.1998049479225,
+    "validation_coverage": 0.8770745816403829,
+    "validation_width": 1110.399609895845,
+    "test_coverage": 0.852440200174464,
+    "test_width": 1110.3996098958448
+}
